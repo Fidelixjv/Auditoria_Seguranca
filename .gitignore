@@ -35,3 +35,5 @@ frontend/.env.local
 Thumbs.db
 .idea/
 .vscode/
+
+data/*.jsonl.gz
